@@ -1,0 +1,10 @@
+.main-navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9999 !important;   /* Header goes on top */
+}
+
+.main-sidebar {
+  z-index: 1000 !important;    /* Sidebar stays below header */
+}
